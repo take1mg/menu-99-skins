@@ -53,6 +53,24 @@
       "updated": "2026-11-29",
       "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/round-midnight-mac.jpg",
       "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/round-midnight.menu99skin"
+    },
+    {
+      "id": "neo-tokio",
+      "name": {
+        "ja": "NEO TOKIO",
+        "en": "NEO TOKIO"
+      },
+      "author": "take-sun",
+      "comment": {
+        "ja": "近未来の電脳都市。ネオンと雨、HUD 風の枠に大きなデジタル時計。時計とカレンダーが右に並ぶ形。",
+        "en": "A near-future cyber city: neon, rain, HUD-style frames, and a big digital clock, with the clock and calendar on the right."
+      },
+      "base": "和風",
+      "size": 63581,
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/neo-tokio-mac.jpg",
+      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/neo-tokio.menu99skin"
     }
   ]
 }
