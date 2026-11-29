@@ -35,6 +35,24 @@
       "updated": "2026-11-29",
       "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/showa-ouchi-mac.jpg",
       "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/showa-ouchi.menu99skin"
+    },
+    {
+      "id": "round-midnight",
+      "name": {
+        "ja": "Round Midnight",
+        "en": "Round Midnight"
+      },
+      "author": "take-sun",
+      "comment": {
+        "ja": "深夜のジャズクラブ。ネオンサインにレコードの時計、サックスのキー、ピアノの鍵盤。時報はビブラフォンの和音。",
+        "en": "A late-night jazz club: a neon sign, a vinyl-record clock, sax-key buttons, piano-key function keys, and a vibraphone chime on the hour."
+      },
+      "base": "和風",
+      "size": 65153,
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/round-midnight-mac.jpg",
+      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/round-midnight.menu99skin"
     }
   ]
 }
