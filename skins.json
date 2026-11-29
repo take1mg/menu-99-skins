@@ -1,24 +1,6 @@
 {
   "skins": [
     {
-      "id": "showa-ouchi",
-      "name": {
-        "ja": "昭和のおうち",
-        "en": "Showa Home"
-      },
-      "author": "take-sun",
-      "comment": {
-        "ja": "昔懐かしい、おばあちゃんのお家のような、昭和テイスト溢れるスキンです。",
-        "en": "A nostalgic skin full of Showa-era charm, like grandma's house."
-      },
-      "base": "和風",
-      "size": 64259,
-      "added": "2026-11-29",
-      "updated": "2026-11-29",
-      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/showa-ouchi-mac.jpg",
-      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/showa-ouchi.menu99skin"
-    },
-    {
       "id": "silent-night",
       "name": {
         "ja": "Silent Night",
@@ -35,6 +17,24 @@
       "updated": "2026-11-29",
       "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/silent-night-mac.jpg",
       "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/silent-night.menu99skin"
+    },
+    {
+      "id": "showa-ouchi",
+      "name": {
+        "ja": "昭和のおうち",
+        "en": "Showa Home"
+      },
+      "author": "take-sun",
+      "comment": {
+        "ja": "昔懐かしい、おばあちゃんのお家のような、昭和テイスト溢れるスキンです。",
+        "en": "A nostalgic skin full of Showa-era charm, like grandma's house."
+      },
+      "base": "和風",
+      "size": 64416,
+      "added": "2026-11-29",
+      "updated": "2026-11-29",
+      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/showa-ouchi-mac.jpg",
+      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/showa-ouchi.menu99skin"
     }
   ]
 }
