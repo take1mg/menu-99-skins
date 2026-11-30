@@ -1,24 +1,6 @@
 {
   "skins": [
     {
-      "id": "silent-night",
-      "name": {
-        "ja": "Silent Night",
-        "en": "Silent Night"
-      },
-      "author": "take-sun",
-      "comment": {
-        "ja": "雪の降る静かなクリスマスの夜。電飾がまたたき、リースの時計と金の星、プレゼントの箱のキー。",
-        "en": "A quiet, snowy Christmas night with twinkling lights, a wreath clock, gold stars, and gift-box keys."
-      },
-      "base": "和風",
-      "size": 66055,
-      "added": "2026-11-29",
-      "updated": "2026-11-29",
-      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/silent-night-mac.jpg",
-      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/silent-night.menu99skin"
-    },
-    {
       "id": "showa-ouchi",
       "name": {
         "ja": "昭和のおうち",
@@ -71,6 +53,24 @@
       "updated": "2026-11-29",
       "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/neo-tokio-mac.jpg",
       "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/neo-tokio.menu99skin"
+    },
+    {
+      "id": "silent-night",
+      "name": {
+        "ja": "Silent Night",
+        "en": "Silent Night"
+      },
+      "author": "take-sun",
+      "comment": {
+        "ja": "雪の降る静かなクリスマスの夜。電飾がまたたき、リースの時計と金の星、プレゼントの箱のキー。",
+        "en": "A quiet, snowy Christmas night with twinkling lights, a wreath clock, gold stars, and gift-box keys."
+      },
+      "base": "和風",
+      "size": 24149,
+      "added": "2026-11-29",
+      "updated": "2026-12-01",
+      "shot": "https://raw.githubusercontent.com/take1mg/menu-99-skins/main/shots/silent-night-mac.jpg",
+      "download": "https://github.com/take1mg/menu-99-skins/releases/download/skins/silent-night.menu99skin"
     }
   ]
 }
